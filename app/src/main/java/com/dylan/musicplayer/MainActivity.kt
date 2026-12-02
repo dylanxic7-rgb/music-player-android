@@ -31,7 +31,7 @@ class MainActivity : Activity() {
  val root=LinearLayout(this).apply{orientation=1;setPadding(18,16,18,10);setBackgroundColor(Color.rgb(16,18,27))}
  fun label(s:String,z:Float=16f)=TextView(this).apply{text=s;textSize=z;setTextColor(Color.WHITE);setPadding(4,7,4,7)}
  root.addView(label("RITMO • MUSIC",25f));root.addView(label("Tu música, a tu manera",14f))
- val search=EditText(this).apply{hint="Buscar canción o artista";setTextColor(-1);setHintTextColor(0xffaab0c0.toInt()};root.addView(search)
+ val search=EditText(this).apply{hint="Buscar canción o artista";setTextColor(-1);setHintTextColor(0xffaab0c0.toInt())};root.addView(search)
  now=label("Selecciona una canción",17f);root.addView(now)
  val controls=LinearLayout(this).apply{gravity=Gravity.CENTER}
  listOf("⏮","▶ / ❚❚","⏭").forEachIndexed{i,t->controls.addView(Button(this).apply{text=t;setOnClickListener{when(i){0->playAt((current-1).coerceAtLeast(0));1->if(player?.isPlaying==true)player?.pause() else player?.start();2->playAt((current+1).coerceAtMost(songs.lastIndex))}}})};root.addView(controls)
