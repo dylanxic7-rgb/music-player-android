@@ -3,7 +3,12 @@ plugins {
     id("org.jetbrains.kotlin.android")
 }
 android {
-    compileOptions {\n        sourceCompatibility = JavaVersion.VERSION_17\n        targetCompatibility = JavaVersion.VERSION_17\n    }\n    kotlinOptions { jvmTarget = "17" }\n    namespace = "com.dylan.musicplayer"
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+    kotlinOptions { jvmTarget = "17" }
+    namespace = "com.dylan.musicplayer"
     compileSdk = 35
     defaultConfig {
         applicationId = "com.dylan.musicplayer"
